@@ -112,9 +112,6 @@ export default function WhyDua() {
             <Link href="/consultation" className="bg-[#C8A24A] text-[#121212] px-16 py-6 font-label-sm uppercase tracking-[0.2em] transition-all duration-300 hover:shadow-[0_0_30px_rgba(200,162,74,0.3)] font-bold inline-block text-center">
               Request Private Briefing
             </Link>
-            <Link href="/catalog" className="border border-[#C8A24A] text-[#C8A24A] px-16 py-6 font-label-sm uppercase tracking-[0.2em] hover:bg-[#C8A24A]/10 transition-all font-bold inline-block text-center">
-              Download Technical PDF
-            </Link>
           </div>
         </div>
       </section>

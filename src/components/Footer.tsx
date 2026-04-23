@@ -22,7 +22,7 @@ export default function Footer() {
             Engineering high-performance culinary environments for private residences globally.
           </p>
           <div className="font-headline-md text-xs tracking-[0.2em] uppercase text-neutral-600">
-            © 2024 Dua Kitchens. Engineering the Art of Gastronomy.
+            © 2026 Dua Kitchens. Engineering the Art of Gastronomy.
           </div>
         </motion.div>
         
@@ -37,8 +37,7 @@ export default function Footer() {
             {[
               { name: "Instagram", href: "https://instagram.com" },
               { name: "LinkedIn", href: "https://linkedin.com" },
-              { name: "Contact Us", href: "/consultation" },
-              { name: "Press Kit", href: "/press" }
+              { name: "Contact Us", href: "/consultation" }
             ].map((item) => (
               <Link key={item.name} href={item.href} className="font-headline-md text-xs tracking-widest uppercase text-neutral-500 hover:text-[#C8A24A] transition-colors duration-300 relative group">
                 {item.name}

@@ -42,9 +42,6 @@ export default function SSeriesWokRange() {
             <Link href="/consultation" className="bg-[#C8A24A] text-[#121212] px-10 py-4 font-label-sm uppercase tracking-widest hover:bg-white hover:text-black transition-colors font-bold group inline-block text-center">
               Request Technical Quote
             </Link>
-            <Link href="/catalog" className="border border-[#C8A24A] text-[#C8A24A] px-10 py-4 font-label-sm uppercase tracking-widest glass-panel hover:bg-[#C8A24A]/10 transition-all font-bold inline-block text-center">
-              Download CAD Specs
-            </Link>
           </div>
         </motion.div>
         

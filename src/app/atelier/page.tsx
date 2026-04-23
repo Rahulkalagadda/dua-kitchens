@@ -49,9 +49,6 @@ export default function Atelier() {
             <Link href="#collections" className="bg-[#C8A24A] text-black px-8 py-4 rounded-lg font-bold uppercase tracking-widest text-sm hover:scale-105 transition-transform inline-block text-center">
               View Collections
             </Link>
-            <Link href="/catalog" className="glass-panel text-white border border-[#C8A24A]/40 px-8 py-4 rounded-lg font-bold uppercase tracking-widest text-sm hover:border-[#C8A24A] transition-all inline-block text-center">
-              Technical Spec Sheets
-            </Link>
           </div>
         </motion.div>
       </section>
@@ -114,7 +111,7 @@ export default function Atelier() {
             </div>
             <div className="absolute inset-x-0 bottom-0 p-8 z-20">
               <p className="text-primary text-sm font-bold uppercase tracking-widest mb-2">Modular System</p>
-              <h3 className="text-white font-headline-md mb-3 text-2xl group-hover:-translate-y-2 transition-transform duration-500">Sub-Zero Modular Systems</h3>
+              <h3 className="text-white font-headline-md mb-3 text-2xl group-hover:-translate-y-2 transition-transform duration-500">Apex Modular Systems</h3>
               <p className="text-on-surface-variant text-sm mb-6 opacity-0 group-hover:opacity-100 transition-all duration-500 -translate-y-4 group-hover:-translate-y-2">
                 Precision-chilled modular cabinetry for high-volume service and ingredient integrity.
               </p>

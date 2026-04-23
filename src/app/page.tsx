@@ -56,9 +56,6 @@ export default function Home() {
               <Link href="/atelier" className="bg-[#C8A24A] text-black px-8 py-4 font-bold text-xs uppercase tracking-widest hover:bg-white transition-colors inline-block text-center">
                 Explore Collection
               </Link>
-              <Link href="/catalog" className="border border-[#C8A24A] text-[#C8A24A] px-8 py-4 font-bold text-xs uppercase tracking-widest hover:bg-[#C8A24A]/10 transition-colors inline-block text-center">
-                Request Catalog
-              </Link>
             </motion.div>
           </motion.div>
 
@@ -128,7 +125,7 @@ export default function Home() {
               },
               {
                 img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBVvI9LUi2TK2k2jE53xObgJIPXZgdf1HXEdOzq4axpSd0MqrYoJMpBfQZNSBQTNlvHWgN2R_n1IjfIJr384XuZCNHQCEH3iufnbI-0qDFtwNQY9J9ZvLGnK6Au97fTMyxoz2C6H3i4em0REgYPf48C6nR0SXYiCPvqQdtqcePJxWpdW4BS3z_KQa0zpGgU421gmseygwl9cqJf1PBUjAsi_Bs3htezBdyx9Mn923eE7obc2MTRZNEid3tZi7az1EDvlbjuF_ZyHa4R",
-                title: "Sub-Zero Modular Refrigeration",
+                title: "Apex Modular Refrigeration",
                 desc: "Precision cooling systems engineered for high-volume service throughput."
               },
               {
